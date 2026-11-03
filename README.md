@@ -2,7 +2,7 @@
 <h1 align="center">Hello There! </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A855F7&width=435&lines=Third+Year+Computer+Science+Student;Outstanding+Award-YIS+Alumni" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A855F7&width=435&lines=Final+Year+Computer+Science+Student;Outstanding+Award-YIS+Alumni" alt="Typing Animation" />
 </p>
  <p align="center"> <img width="1200" height="400" alt="HE IIO" src="https://github.com/user-attachments/assets/9089fd40-dd07-4b83-a020-bcd97c0cbbc3" />
 </p> 
@@ -12,7 +12,7 @@
 ### About Me
 <img width="240" alt="codingcat" align="right" src="https://github.com/user-attachments/assets/dad44ce7-2a64-49d2-830c-1b5210cc69cd" />
 
-* I'm a **3rd-year CS undergraduate, aspiring software engineer**,
+* I'm a **final-year CS undergraduate, aspiring software engineer**,
   passionate about software development, and aim to contribute
   meaningful cool projects.
 * I love **learning and testing new things**.
